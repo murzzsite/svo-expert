@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /svo-expert/scripts.html
+Disallow: /svo-expert/outreach.html
+Disallow: /svo-expert/materials.html
+Disallow: /scripts.html
+Disallow: /outreach.html
+Disallow: /materials.html
+
+Sitemap: https://murzzsite.github.io/svo-expert/sitemap.xml

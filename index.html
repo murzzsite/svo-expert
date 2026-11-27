@@ -3,8 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>СЛУЖБА ПО КОНТРАКТУ — помощь в оформлении контракта на военную службу</title>
-<meta name="description" content="Помогаем поступить на военную службу по контракту на желаемое направление, получить максимальную выплату и хорошее отношение в части. Бесплатно для кандидата. Работаем по всей России.">
+<title>СЛУЖБА ПО КОНТРАКТУ: помощь в оформлении контракта на военную службу по всей России</title>
+<meta name="description" content="Помощь в оформлении контракта на военную службу: выбор региона и направления, суммы региональных выплат, сопровождение на этапах. Бесплатно для кандидата. Работаем по всей России.">
+<link rel="canonical" href="https://murzzsite.github.io/svo-expert/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="СЛУЖБА ПО КОНТРАКТУ: помощь в оформлении контракта на военную службу по всей России">
+<meta property="og:description" content="Помощь в оформлении контракта на военную службу: выбор региона и направления, суммы региональных выплат, сопровождение на этапах. Бесплатно для кандидата. Работаем по всей России.">
+<meta property="og:url" content="https://murzzsite.github.io/svo-expert/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="СЛУЖБА ПО КОНТРАКТУ">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"СЛУЖБА ПО КОНТРАКТУ","url":"https://murzzsite.github.io/svo-expert/","telephone":"+7 991 724-84-23","areaServed":"RU","sameAs":["https://t.me/pro_svo_expert"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
@@ -343,6 +353,7 @@
           <div class="form__row">
             <textarea name="comment" placeholder="Комментарий (необязательно)" rows="3"></textarea>
           </div>
+          <label class="form__consent"><input type="checkbox" name="consent" required> <span>Я согласен(на) на обработку персональных данных согласно <a href="privacy.html" target="_blank" rel="noopener">политике обработки данных</a></span></label>
           <button type="submit" class="btn btn--primary btn--lg form__submit">Оставить заявку</button>
           <p class="form__note">Отправляя заявку, вы соглашаетесь с <a href="privacy.html">политикой обработки данных</a>.</p>
         </form>
@@ -396,5 +407,12 @@
 </a>
 
 <script src="script.js"></script>
+<div class="cookie" id="cookieBar" hidden>
+  <span>Сайт использует cookie и подобные технологии для работы и статистики. Продолжая пользоваться сайтом, вы соглашаетесь с этим. <a href="privacy.html">Подробнее</a></span>
+  <button type="button" id="cookieOk">Понятно</button>
+</div>
+<script>
+(function(){var b=document.getElementById('cookieBar'),ok=document.getElementById('cookieOk');if(!b||!ok)return;var seen=false;try{seen=localStorage.getItem('cookieOk')==='1';}catch(e){}if(!seen)b.hidden=false;ok.addEventListener('click',function(){b.hidden=true;try{localStorage.setItem('cookieOk','1');}catch(e){}});})();
+</script>
 </body>
 </html>
